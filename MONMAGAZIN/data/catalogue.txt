@@ -1,0 +1,13 @@
+i5|Intel Core i5-13600K|289.99
+i7|Intel Core i7-13700K|389.99
+r5|AMD Ryzen 5 7600X|249.99
+r7|AMD Ryzen 7 7700X|349.99
+ram16|RAM DDR5 16 Go|69.99
+ram32|RAM DDR5 32 Go|129.99
+ssd1t|SSD NVMe 1 To|99.99
+ssd2t|SSD NVMe 2 To|179.99
+clavier|Clavier mécanique RGB|79.99
+souris|Souris gaming 16000 DPI|49.99
+g1|Garantie 1 an (incluse)|0.00
+g2|Garantie 2 ans (+5%)|0.05
+g3|Garantie 3 ans (+10%)|0.10
